@@ -1,0 +1,4 @@
+.vs/
+Eliminate Game.vcxproj
+Eliminate Game.vcxproj.filters
+Eliminate Game.vcxproj.user
